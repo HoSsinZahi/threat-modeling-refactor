@@ -1,0 +1,27 @@
+{
+  "name": "threat-modeling-refactor",
+  "version": "1.0.0",
+  "description": "Beginner-friendly cybersecurity project for refactored threat modeling, secure authentication, JWT authorization, risk scoring, and automated tests.",
+  "main": "src/solve.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "demo": "node src/solve.js"
+  },
+  "keywords": [
+    "cybersecurity",
+    "threat-modeling",
+    "jwt",
+    "bcryptjs",
+    "jest"
+  ],
+  "author": "EL HOUSSINE ZAHI",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
